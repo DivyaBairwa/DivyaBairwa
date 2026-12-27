@@ -1,4 +1,4 @@
-<a href="https://meetdivya.vercel.app/"><img src="./banner.jpg" alt="Divya Bairwa. I test AI answers before people have to trust them." width="100%"></a>
+<a href="https://meetdivya.vercel.app/"><img src="./profile-banner.jpg" alt="Divya Bairwa. I test AI answers before people have to trust them." width="100%"></a>
 
 <p align="center">
   <a href="https://meetdivya.vercel.app/"><img src="./btn-portfolio.svg" alt="See my portfolio" height="44"></a>
